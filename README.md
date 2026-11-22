@@ -227,6 +227,7 @@ A collection of awesome things.
 - [Paladin1991/dotfiles.i3-gaps](https://github.com/Paladin1991/dotfiles.i3-gaps) - 
 - [SquareBracketAssociates/Booklet-Smacc](https://github.com/SquareBracketAssociates/Booklet-Smacc) - A booklet on the Smacc compiler compiler framework
 - [klange/Firefox-UI-Fix](https://github.com/klange/Firefox-UI-Fix) - 🦊 I respect proton UI and aim to improve it.
+- [wmutschl/mutschler.dev](https://github.com/wmutschl/mutschler.dev) - Tech blog
 
 ## Clojure
 
@@ -376,7 +377,6 @@ A collection of awesome things.
 - [permazen/permazen](https://github.com/permazen/permazen) - Language-Natural Persistence Layer for Java
 - [pypy/pypy.org](https://github.com/pypy/pypy.org) - Sources for website at https://www.pypy.org
 - [viebel/klipse](https://github.com/viebel/klipse) - Klipse is a JavaScript plugin for embedding interactive code snippets in tech blogs.
-- [wmutschl/mutschler.dev](https://github.com/wmutschl/mutschler.dev) - Tech blog
 
 ## Haskell
 
