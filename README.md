@@ -475,7 +475,7 @@ A collection of awesome things.
 - [unktomi/form-follows-function](https://github.com/unktomi/form-follows-function) - F3 Programming Language
 - [usethesource/rascal](https://github.com/usethesource/rascal) - The implementation of the Rascal meta-programming language (including interpreter, type checker, parser generator, compiler and JVM based run-time system)
 - [wucao/jw3gparser](https://github.com/wucao/jw3gparser) - Java Warcraft Ⅲ Replay Parser（Java解析《魔兽争霸3》游戏录像工具）
-- [xoureldeen/Vectras-VM-Android](https://github.com/xoureldeen/Vectras-VM-Android) - It's a Virtual Machine App for Android Which is Based on QEMU
+- [xoureldeen/Vectras-VM-Android](https://github.com/xoureldeen/Vectras-VM-Android) - It's a Virtual Machine App for Android Which is Based on QEMU, Community Edition.
 - [zbra-dev/android-linq](https://github.com/zbra-dev/android-linq) - Manipulate collections easily using C# LINQ style queries and Java 8 closures.
 
 ## JavaScript
